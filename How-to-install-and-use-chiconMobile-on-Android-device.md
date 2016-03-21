@@ -10,9 +10,11 @@ As the chiconMobile application is not yet available on the Google playStore, yo
 * Get the last stable version apk [here](http://www.chicon.fr/apk/ChiconMobile.apk)
 * Transfer the apk to your phone via a USB cable or directly browse to [http://www.chicon.fr/apk/ChiconMobile.apk] with your Android device.
 * With a file browser, locate the transfered apk and click to install.
+* Start your application, you should have a login/password form.
+
 
 ## Creating an account on the chic'on application cloud
-Creating an account is free. This step has not been tested on a mobile device. I recommend to do it from a Desktop with a modern Internet browser. Tested and validated on Chrome 49
+Creating an account is free. This step has not been tested on a mobile device. I recommend to do it from a Desktop with a modern Internet browser. Tested and validated on Chrome 49. Not possible through the chiconMobile application
 * Go on http://www.chicon.fr/ and click on the register tab.
 
 
@@ -22,7 +24,7 @@ Creating an account is free. This step has not been tested on a mobile device. I
 * Fill the required information to create your account
 
 ## Adding a chicon Virtual lamp to your account
-This step has not been tested on a mobile device. I recommend to do it from a Desktop with a modern Internet browser. Tested and validated on Chrome 49
+This step has not been tested on a mobile device. I recommend to do it from a Desktop with a modern Internet browser. Tested and validated on Chrome 49. Not possible through the chiconMobile application
 Once your account is created, you can log in clicking the "login" link in the top right corner.
 On the "My Account" tab, you need to:
 * Request a serial number for the "virtual" device type, select virtual and click on "request"
@@ -33,8 +35,8 @@ On the "My Account" tab, you need to:
 
 * Now your virtual lamp  is linked to your account and will be listed in your chiconMobile application.
 
-## Adding a chicon application to your account
-This step has not been tested on a mobile device. I recommend to do it from a Desktop with a modern Internet browser. Tested and validated on Chrome 49
+## Adding applications to your account
+This step has not been tested on a mobile device. I recommend to do it from a Desktop with a modern Internet browser. Tested and validated on Chrome 49. Not possible through the chiconMobile application
 When you create an account no application are linked. You must add application to your account to be able to assign them on your virtual lamp.
 
 * Log in with your account
@@ -50,3 +52,13 @@ When you create an account no application are linked. You must add application t
 
 * Application are now available on all your devices configuration page
 
+## Installing applications on your virtual lamp
+This step has not been tested on a mobile device. I recommend to do it from a Desktop with a modern Internet browser. Tested and validated on Chrome 49. Not possible through the chiconMobile application
+* Log in with your account
+* On your account page, from the device list, click on the green arrow to reach the device configuration page.
+* Drag application to the center of the screen to add application to your device (ex: Weather application)
+* Fill in the different configuration popup forms (ex: Weather forecast for tommorow in Lille - North of France)
+
+
+## Now you can use your mobile application and enjoy your chic'on virtual lamp
+[[Using the chiconMobile application]]
