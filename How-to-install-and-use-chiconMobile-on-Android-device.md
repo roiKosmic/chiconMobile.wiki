@@ -1,4 +1,4 @@
-# Installing the APK on your Android device
+## Installing the APK on your Android device
 As the chiconMobile application is not yet available on the Google playStore, you have to follow these steps to install.
 
 *  Enable unknow sources on your Android device: Settings >> Security >> Unknown sources
