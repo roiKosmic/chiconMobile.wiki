@@ -24,4 +24,13 @@ Creating an account is free.
 ## Adding a chicon Virtual lamp to your account
 Once your account is created, you can log in clicking the "login" link in the top right corner.
 On the "My Account" tab, you need to:
-* 
+* Request a serial number for the "virtual" device type, select virtual and click on "request"
+* You will get a e-mail with the generated serial number, copy and paste the serial number in the "> Adding device" section and click on add
+
+![Requesting and adding a virtual lamp]
+(https://github.com/roiKosmic/chiconMobile/blob/master/wiki/addingDevice.PNG)
+
+* Now your virtual lamp  is linked to your account and will be listed in your chiconMobile application.
+
+
+
