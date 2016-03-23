@@ -56,8 +56,21 @@ When you create an account no application are linked. You must add application t
 This step has not been tested on a mobile device. I recommend to do it from a Desktop with a modern Internet browser. Tested and validated on Chrome 49. Not possible through the chiconMobile application
 * Log in with your account
 * On your account page, from the device list, click on the green arrow to reach the device configuration page.
+![Device list]
+(https://github.com/roiKosmic/chiconMobile/blob/master/wiki/deviceList.PNG)
+* The configuration page opens.
+![Configuration page]
+(https://github.com/roiKosmic/chiconMobile/blob/master/wiki/applicationPage.jpg)
 * Drag application to the center of the screen to add application to your device (ex: Weather application)
+![Adding weather application]
+(https://github.com/roiKosmic/chiconMobile/blob/master/wiki/applicationPage2.jpg)
 * Fill in the different configuration popup forms (ex: Weather forecast for tommorow in Lille - North of France)
+![Adding weather application]
+(https://github.com/roiKosmic/chiconMobile/blob/master/wiki/applicationPage3.jpg)
+![Adding weather application]
+(https://github.com/roiKosmic/chiconMobile/blob/master/wiki/applicationPage4.jpg)
+![Adding weather application]
+(https://github.com/roiKosmic/chiconMobile/blob/master/wiki/applicationPage5.jpg)
 
 
 ## Now you can use your mobile application and enjoy your chic'on virtual lamp
