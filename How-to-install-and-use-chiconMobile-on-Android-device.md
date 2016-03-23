@@ -62,6 +62,7 @@ This step has not been tested on a mobile device. I recommend to do it from a De
 ![Configuration page]
 (https://github.com/roiKosmic/chiconMobile/blob/master/wiki/applicationPage.jpg)
 * Drag application to the center of the screen to add application to your device (ex: Weather application)
+* Drag the LED to one of the three rectangle (first represents the left virtual LED, second the top virtual led and third the right virtual led)
 ![Adding weather application]
 (https://github.com/roiKosmic/chiconMobile/blob/master/wiki/applicationPage2.jpg)
 * Fill in the different configuration popup forms (ex: Weather forecast for tommorow in Lille - North of France)
@@ -71,6 +72,10 @@ This step has not been tested on a mobile device. I recommend to do it from a De
 (https://github.com/roiKosmic/chiconMobile/blob/master/wiki/applicationPage4.jpg)
 ![Adding weather application]
 (https://github.com/roiKosmic/chiconMobile/blob/master/wiki/applicationPage5.jpg)
+
+
+
+> Now the weather forecast is displayed on your virtual lamp on the left virtual LED.
 
 
 ## Now you can use your mobile application and enjoy your chic'on virtual lamp
