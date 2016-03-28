@@ -27,6 +27,7 @@ Click on the LED, the confirmation page will appear
 
 ## Quitting the application
 Go back to the devices list page and click on the cross on the top right corner. A popup will ask the close confirmation.
+
 ![Application close popup]
 (https://github.com/roiKosmic/chiconMobile/blob/master/wiki/applicationClosePopup.png)
 
