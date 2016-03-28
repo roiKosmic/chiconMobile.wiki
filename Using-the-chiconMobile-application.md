@@ -1,5 +1,7 @@
 ## Login
 Once installed, you can run the application. First you will arrive on the login page. Fill in your credentials of your chic'on account. If you do not have any account, create one on your personnal chic'on platform or use the free platform hosted on http://www.chicon.fr/
+Tick "Remember me" if you do not want to re fill your credentials each time the application is started.
+
 ![Login page]
 (https://github.com/roiKosmic/chiconMobile/blob/master/wiki/loginPage.png)
 ## Devices list
