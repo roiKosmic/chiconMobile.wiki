@@ -22,7 +22,7 @@ If you click on the Led, it will execute the "led clicked" event triggered by so
 
 Click on the LED, the confirmation page will appear
 ![Led selection page]
-(https://github.com/roiKosmic/chiconMobile/blob/master/wiki/ledSelectionPage.png)
+(https://github.com/roiKosmic/chiconMobile/blob/master/wiki/ledConfirmationPage.png)
 
 
 ## Quitting the application
